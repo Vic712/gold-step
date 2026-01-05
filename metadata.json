@@ -1,0 +1,7 @@
+{
+  "name": "Goldstep Hotels Abraka",
+  "description": "A luxurious, high-end 4-star hotel website for Goldstep Hotels in Abraka, Nigeria, featuring a sleek gold and black aesthetic, booking integration, and stunning room galleries.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
